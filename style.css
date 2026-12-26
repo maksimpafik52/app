@@ -1,0 +1,107 @@
+body {
+    margin: 0 auto;
+    width: 1280px;
+    height: 720px;
+    background-color: rgba(48, 46, 142, 1);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.login-container {
+    background-color: rgb(69, 68, 152, 1);
+    width: 533px;
+    height: 570px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.login-img {
+    width: 36px;
+    height: 36px;
+    padding-top: 80px;
+}
+
+.login-title {
+    font-size: 27px;
+    font-weight: 400;
+    line-height: 100%;
+    color: rgba(251, 251, 251, 1);
+    margin-bottom: 52px;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+    justify-content: center;
+    align-items: center;
+}
+
+input {
+    width: 409px;
+    height: 35px;
+    background: transparent;
+    border: none;
+    border-bottom: 2px solid rgba(255, 255, 255, 0.4);
+}
+
+input::placeholder {
+    color: rgba(255, 255, 255, 0.4);
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 100%;
+    padding-left: 30px;
+}
+
+.form-img {
+    width: 24px;
+    height: 24px;
+    position: absolute;
+}
+
+.login-btn {
+    width: 300px;
+    height: 50px;
+    border: none;
+    border-radius: 20px;
+    color: rgba(251, 251, 251, 1);
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 100%;
+    background: linear-gradient(rgba(255, 199, 39, 1), rgba(158, 64, 186, 1), rgba(112, 0, 255, 1));
+}
+
+.login-btn:hover {
+    transform: scaleX(0.98) scaleY(0.98);
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.4);
+    transition: transform 0.3s ease;
+}
+
+.login-btn:active {
+    transform: scaleX(0.9) scaleY(0.9);
+}
+
+.login-subbtn {
+    background-color: rgba(252, 252, 252, 1);
+    color: rgba(98, 63, 139, 1);
+    border: none;
+    width: 300px;
+    height: 50px;
+    border-radius: 20px;
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 100%;
+}
+
+.login-subbtn:hover {
+    transform: scaleX(0.98) scaleY(0.98);
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.4);
+    transition: transform 0.3s ease;
+}
+
+.login-subbtn:active {
+    transform: scaleX(0.9) scaleY(0.9);
+}
